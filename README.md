@@ -100,6 +100,4 @@ Keep custom code inside CubeMX `USER CODE BEGIN` / `USER CODE END` blocks so it 
 - Recheck sensor thresholds and document calibration / warm-up conditions.
 - Finish enclosure, wiring organization, and demonstration preparation.
 
-## License
 
-No project license is specified yet. Add a license file if you want others to have explicit reuse and redistribution rights.
