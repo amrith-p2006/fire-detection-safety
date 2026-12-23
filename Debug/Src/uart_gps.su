@@ -1,0 +1,4 @@
+../Src/uart_gps.c:8:6:gps_init	4	static
+../Src/uart_gps.c:13:15:nmea_to_decimal	64	static
+../Src/uart_gps.c:26:6:gps_parse_gpgga	216	static
+../Src/uart_gps.c:70:6:gps_get_fix	24	static

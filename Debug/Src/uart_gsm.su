@@ -1,0 +1,6 @@
+../Src/uart_gsm.c:10:13:uart_gsm_write	16	static
+../Src/uart_gsm.c:16:13:uart_gsm_wait_for	160	static
+../Src/uart_gsm.c:38:6:gsm_init	8	static
+../Src/uart_gsm.c:47:6:gsm_check_ready	16	static
+../Src/uart_gsm.c:54:6:gsm_set_text_mode	16	static
+../Src/uart_gsm.c:61:6:gsm_send_sms	88	static

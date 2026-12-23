@@ -1,0 +1,6 @@
+../Src/adc_sensors.c:15:6:adc_sensors_init	1
+../Src/adc_sensors.c:23:17:adc_read_channel	1
+../Src/adc_sensors.c:40:10:adc_read_smoke	1
+../Src/adc_sensors.c:49:9:adc_read_temp_c	1
+../Src/adc_sensors.c:64:6:adc_sim_set_smoke	1
+../Src/adc_sensors.c:65:6:adc_sim_set_temp	1

@@ -1,0 +1,8 @@
+../Inc/dwt_delay.h:8:24:timer_now_us	4	static
+../Src/dht11.c:12:29:line_state	8	static
+../Src/dht11.c:17:17:measure_pulse	24	static
+../Src/dht11.c:30:6:dht11_init	8	static
+../Src/dht11.c:36:6:dht11_read	32	static,ignoring_inline_asm
+../Src/dht11.c:91:5:dht11_last_error	4	static
+../Src/dht11.c:96:6:dht11_read_retry	24	static
+../Src/dht11.c:109:10:dht11_debug_bit_time	16	static

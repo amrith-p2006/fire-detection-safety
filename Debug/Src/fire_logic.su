@@ -1,0 +1,2 @@
+../Src/fire_logic.c:8:6:fire_logic_init	4	static
+../Src/fire_logic.c:13:6:fire_logic_update	24	static
